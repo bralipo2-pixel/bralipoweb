@@ -50,9 +50,31 @@
   "published": true,
   "order": 2,
   "date": "2026-11-07T14:24:00.000-03:00",
-  "gallery": [],
+  "gallery": [
+    {
+      "size": "adjusted",
+      "image": "/images/uploads/cafeaelia.jpeg",
+      "es": {
+        "alt": "Aelia en el café"
+      },
+      "en": {
+        "alt": "Aelia in the coffee"
+      }
+    },
+    {
+      "size": "adjusted",
+      "image": "/images/uploads/replace_model_with_aelia_202609030949.jpeg",
+      "es": {
+        "alt": "selfie en el espejo"
+      },
+      "en": {
+        "alt": "mirror selfie"
+      }
+    }
+  ],
   "status": "live",
   "cover": "/images/uploads/gemini_generated_image_ro5sg4ro5sg4ro5s.jfif",
+  "coverSize": "adjusted",
   "title": "aelia.afterdark",
   "category": "influencers"
 }
