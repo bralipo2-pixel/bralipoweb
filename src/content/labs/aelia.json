@@ -70,11 +70,41 @@
       "en": {
         "alt": "mirror selfie"
       }
+    },
+    {
+      "size": "adjusted",
+      "image": "/images/uploads/reemplazar_modelo_por_aelia_202609040115.jpeg",
+      "es": {
+        "alt": "Aelia en Tokyo"
+      },
+      "en": {
+        "alt": "Aelia in Tokyo"
+      }
+    },
+    {
+      "size": "adjusted",
+      "image": "/images/uploads/cambiar_modelo_por_aelia_202609080420.jpeg",
+      "es": {
+        "alt": "Aelia en la bañera"
+      },
+      "en": {
+        "alt": "Aelia in the bath"
+      }
+    },
+    {
+      "size": "full",
+      "image": "/images/uploads/cambia_esa_modelo_por_aelia_202609040350.jpeg",
+      "es": {
+        "alt": "Aelia promo"
+      },
+      "en": {
+        "alt": "Aelia promo"
+      }
     }
   ],
   "status": "live",
   "cover": "/images/uploads/gemini_generated_image_ro5sg4ro5sg4ro5s.jfif",
-  "coverSize": "compact",
+  "coverSize": "adjusted",
   "title": "aelia.afterdark",
   "category": "influencers"
 }
