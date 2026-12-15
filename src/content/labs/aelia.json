@@ -54,52 +54,32 @@
     {
       "size": "adjusted",
       "image": "/images/uploads/cafeaelia.jpeg",
-      "es": {
-        "alt": "Aelia en el café"
-      },
-      "en": {
-        "alt": "Aelia in the coffee"
-      }
+      "es": { "alt": "Aelia en el café", "caption": "" },
+      "en": { "alt": "Aelia at a café", "caption": "" }
     },
     {
       "size": "adjusted",
       "image": "/images/uploads/replace_model_with_aelia_202609030949.jpeg",
-      "es": {
-        "alt": "selfie en el espejo"
-      },
-      "en": {
-        "alt": "mirror selfie"
-      }
+      "es": { "alt": "Aelia frente al espejo", "caption": "" },
+      "en": { "alt": "Aelia taking a mirror selfie", "caption": "" }
     },
     {
       "size": "adjusted",
       "image": "/images/uploads/reemplazar_modelo_por_aelia_202609040115.jpeg",
-      "es": {
-        "alt": "Aelia en Tokyo"
-      },
-      "en": {
-        "alt": "Aelia in Tokyo"
-      }
+      "es": { "alt": "Aelia en Tokio", "caption": "" },
+      "en": { "alt": "Aelia in Tokyo", "caption": "" }
     },
     {
       "size": "adjusted",
       "image": "/images/uploads/cambiar_modelo_por_aelia_202609080420.jpeg",
-      "es": {
-        "alt": "Aelia en la bañera"
-      },
-      "en": {
-        "alt": "Aelia in the bath"
-      }
+      "es": { "alt": "Aelia en una escena de baño", "caption": "" },
+      "en": { "alt": "Aelia in a bath scene", "caption": "" }
     },
     {
-      "size": "full",
+      "size": "adjusted",
       "image": "/images/uploads/cambia_esa_modelo_por_aelia_202609040350.jpeg",
-      "es": {
-        "alt": "Aelia promo"
-      },
-      "en": {
-        "alt": "Aelia promo"
-      }
+      "es": { "alt": "Imagen promocional de Aelia", "caption": "" },
+      "en": { "alt": "Aelia promotional image", "caption": "" }
     }
   ],
   "status": "live",

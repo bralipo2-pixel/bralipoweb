@@ -1,0 +1,76 @@
+---
+import { href } from '../data.js';
+const { lang = 'es' } = Astro.props;
+const es = lang === 'es';
+---
+<section class="quecomo-story section" aria-labelledby="quecomo-story-title">
+  <p class="eyebrow">02 / {es ? 'LA EXPERIENCIA' : 'THE EXPERIENCE'}</p>
+  <div class="story-heading">
+    <div><h2 id="quecomo-story-title">{es ? 'De lo que hay, a algo rico.' : 'From what you have, to something good.'}</h2>
+      <p>{es ? 'Una idea cotidiana convertida en una herramienta sencilla para decidir qué cocinar.' : 'An everyday question turned into a simple tool for deciding what to cook.'}</p></div>
+    <a class="story-try" href="https://quecomoia.netlify.app/" target="_blank" rel="noopener noreferrer">{es ? 'Probar ¿Qué como?' : 'Try ¿Qué como?'} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+  </div>
+
+  <div class="story-flow" aria-label={es ? 'Recorrido de la aplicación' : 'App journey'}>
+    <article class="flow-card flow-pantry">
+      <span class="flow-index">01 / {es ? 'LO QUE TENÉS' : 'WHAT YOU HAVE'}</span>
+      <h3>{es ? 'Ingredientes a mano' : 'Ingredients on hand'}</h3>
+      <p>{es ? 'Cargás qué ingredientes tenés y en qué cantidad.' : 'Add the ingredients you have and their quantities.'}</p>
+      <div class="ingredient-list"><small>{es ? 'Ejemplo visual' : 'Illustrative example'}</small><span><i class="ingredient-dot carrot"></i>{es ? 'Zanahoria' : 'Carrot'} <b>2</b></span><span><i class="ingredient-dot eggplant"></i>{es ? 'Berenjena' : 'Eggplant'} <b>1</b></span><span><i class="ingredient-dot tomato"></i>{es ? 'Tomate' : 'Tomato'} <b>3</b></span></div>
+    </article>
+    <svg class="flow-arrow" viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h40m-9-9 9 9-9 9"/></svg>
+    <article class="flow-card flow-ai">
+      <span class="flow-index">02 / {es ? 'LA IDEA' : 'THE IDEA'}</span>
+      <div class="spark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="m20 2 3.8 13.2L37 20l-13.2 3.8L20 37l-3.8-13.2L3 20l13.2-4.8L20 2Z"/><path d="m32 27 1.8 5.2L39 34l-5.2 1.8L32 41l-1.8-5.2L25 34l5.2-1.8L32 27Z"/></svg></div>
+      <h3>{es ? 'La IA propone' : 'AI suggests'}</h3>
+      <p>{es ? 'Recetas posibles a partir de tus ingredientes.' : 'Recipes you can make with those ingredients.'}</p>
+      <div class="recipe-chip">{es ? 'Idea de receta' : 'Recipe idea'} <span>{es ? 'ver receta' : 'view recipe'} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></span></div>
+    </article>
+    <svg class="flow-arrow" viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h40m-9-9 9 9-9 9"/></svg>
+    <article class="flow-card flow-save">
+      <span class="flow-index">03 / {es ? 'A TU MANERA' : 'YOUR WAY'}</span>
+      <div class="save-symbol" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M10 5h16a2 2 0 0 1 2 2v25l-10-7-10 7V7a2 2 0 0 1 2-2Z"/></svg></div>
+      <h3>{es ? 'Guardá y compartí' : 'Save and share'}</h3>
+      <p>{es ? 'Conservá tus ideas favoritas o mandáselas a alguien.' : 'Keep your favourite ideas or send them to someone.'}</p>
+      <div class="saved-label"><span>✓</span> {es ? 'Receta guardada' : 'Recipe saved'}</div>
+    </article>
+  </div>
+
+  <div class="story-bottom"><span>{es ? 'UNA PREGUNTA DE TODOS LOS DÍAS' : 'AN EVERYDAY QUESTION'}</span><p>{es ? 'La tecnología también puede resolver problemas pequeños y reales.' : 'Technology can solve small, real-life problems too.'}</p><a href={href(lang,'contact')}>{es ? '¿Tenés una idea para una app?' : 'Have an app idea?'} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div>
+</section>
+<style>
+  .quecomo-story{background:#f3f4ef;color:#1e1e1e}
+  .quecomo-story .eyebrow,.story-flow .flow-index,.story-bottom>span{color:#60665b}
+  .story-heading{display:flex;align-items:end;justify-content:space-between;gap:30px;margin:0 0 42px}
+  .story-heading h2{max-width:850px}
+  .story-heading p{max-width:650px;margin:14px 0 0;color:#5d6258;line-height:1.65}
+  .story-try,.story-bottom a{display:inline-flex;align-items:center;gap:12px;color:inherit;text-decoration:none;font-size:14px;white-space:nowrap;border-bottom:1px solid #1e1e1e;padding:0 0 9px}
+  .story-try svg,.story-bottom a svg{width:17px;fill:none;stroke:currentColor;stroke-width:1.6}
+  .story-flow{display:grid;grid-template-columns:minmax(0,1fr) 42px minmax(0,1fr) 42px minmax(0,1fr);align-items:center;gap:16px}
+  .flow-card{position:relative;min-height:320px;padding:25px;background:#fff;border:1px solid #1e1e1e20;display:flex;flex-direction:column;overflow:hidden}
+  .flow-index{font-size:10px;letter-spacing:.12em}
+  .flow-card h3{font-size:clamp(23px,2.7vw,34px);letter-spacing:-.045em;margin:32px 0 8px}
+  .flow-card p{max-width:290px;margin:0;color:#62665e;font-size:13px;line-height:1.6}
+  .ingredient-list{margin-top:auto;padding-top:25px;display:grid;gap:9px}
+  .ingredient-list small{font-size:9px;color:#73786e;letter-spacing:.08em;text-transform:uppercase}
+  .ingredient-list span{display:flex;align-items:center;gap:9px;border-top:1px solid #1e1e1e16;padding-top:8px;font-size:12px}
+  .ingredient-list b{margin-left:auto;font-weight:500;color:#60665b}
+  .ingredient-dot{width:10px;height:10px;border-radius:50%;background:#f48a32}.ingredient-dot.eggplant{background:#7653a5}.ingredient-dot.tomato{background:#e54d39}
+  .flow-arrow{width:100%;fill:none;stroke:#74796e;stroke-width:1.4}
+  .flow-ai{background:#20211f;color:#f5f5ef;border-color:#20211f}
+  .flow-ai .flow-index,.flow-ai p{color:#c0c4ba}
+  .spark{position:absolute;right:24px;top:55px;width:38px;color:#79f23c}
+  .spark svg,.save-symbol svg{width:100%;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
+  .recipe-chip{margin-top:auto;padding:15px 0 0;border-top:1px solid #ffffff30;font-size:13px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .recipe-chip span{display:flex;align-items:center;gap:5px;font-size:10px;color:#bfc3ba}
+  .recipe-chip span svg{width:13px;fill:none;stroke:currentColor;stroke-width:1.6}
+  .save-symbol{margin-top:27px;width:36px;color:#5fbd31}
+  .flow-save h3{margin-top:18px}
+  .saved-label{margin-top:auto;padding-top:24px;display:flex;gap:8px;align-items:center;font-size:12px}
+  .saved-label span{width:21px;height:21px;border-radius:50%;display:grid;place-items:center;background:#79f23c;color:#171916;font-weight:700}
+  .story-bottom{display:grid;grid-template-columns:1fr 1.2fr auto;align-items:center;gap:26px;border-top:1px solid #1e1e1e30;margin-top:40px;padding-top:24px}
+  .story-bottom>span{font-size:10px;letter-spacing:.12em}
+  .story-bottom p{margin:0;font-size:15px;line-height:1.5}
+  .story-bottom a{font-size:12px}
+  @media(max-width:760px){.story-heading{align-items:flex-start;flex-direction:column;margin-bottom:28px}.story-flow{grid-template-columns:1fr;gap:14px}.flow-card{min-height:290px;padding:22px}.flow-arrow{width:28px;transform:rotate(90deg);justify-self:center;margin:0}.story-bottom{grid-template-columns:1fr;gap:12px;margin-top:28px}.story-bottom p{font-size:14px}}
+</style>

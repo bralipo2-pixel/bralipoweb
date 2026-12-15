@@ -1,0 +1,79 @@
+{
+  "demo": false,
+  "en": {
+    "summary": "A clear digital first step for families discovering E.P.P.I.N. through referrals in Pilar.",
+    "description": "E.P.P.I.N. had built a trusted reputation in Pilar through years of referrals. When a family heard the name and searched online, they needed to quickly understand the team, its services and how to get in touch.\n\nBraLipo designed and developed a WordPress website to answer those questions with clear information about services, the team and a three-step process. WhatsApp is available from every screen, while an institutional email supports family inquiries and professional applications. Search Console and Jetpack Stats were set up to help the team understand how people find and use the site.",
+    "scope": "Web design · WordPress development · SEO setup · Analytics",
+    "role": "Website strategy, visual design, WordPress development, launch, measurement setup and ongoing maintenance.",
+    "alt": "Laptop displaying the E.P.P.I.N. website on a pedestal against a pale green gradient background.",
+    "seoTitle": "E.P.P.I.N. Website Case Study | Bralipo",
+    "seoDescription": "How Bralipo designed and developed E.P.P.I.N.’s WordPress website to help families in Pilar learn about the team and make an inquiry."
+  },
+  "slug": "eppin",
+  "featured": false,
+  "es": {
+    "summary": "Un primer paso digital claro para las familias que conocen E.P.P.I.N. por recomendación en Pilar.",
+    "description": "E.P.P.I.N. construyó una reputación de confianza en Pilar a lo largo de años de recomendaciones. Cuando una familia escuchaba el nombre y lo buscaba en internet, necesitaba entender rápidamente quiénes integran el equipo, qué servicios ofrece y cómo consultar.\n\nBraLipo diseñó y desarrolló un sitio web en WordPress para responder esas preguntas con información clara sobre los servicios, el equipo y un proceso de tres pasos. WhatsApp está disponible desde cada pantalla, y un email institucional recibe consultas de familias y postulaciones profesionales. Se configuraron Google Search Console y Jetpack Stats para ayudar al equipo a comprender cómo las personas encuentran y usan el sitio.",
+    "scope": "Diseño web · Desarrollo en WordPress · Configuración SEO · Analítica",
+    "role": "Estrategia, diseño visual, desarrollo en WordPress, puesta en línea, configuración de medición y mantenimiento continuo.",
+    "alt": "Laptop mostrando el sitio web de E.P.P.I.N. sobre un pedestal, con un fondo degradado verde claro.",
+    "seoTitle": "E.P.P.I.N.: caso de diseño web | BraLipo",
+    "seoDescription": "Cómo BraLipo diseñó y desarrolló el sitio web de E.P.P.I.N. para que las familias de Pilar conozcan al equipo y puedan hacer una consulta."
+  },
+  "published": true,
+  "order": 5,
+  "date": "2026-12-13T12:00:00.000-03:00",
+  "gallery": [],
+  "blocks": [
+    {
+      "type": "text",
+      "es": {
+        "title": "Una experiencia pensada para la búsqueda por nombre",
+        "body": "El sitio organiza la información que una familia necesita después de recibir una recomendación: qué hace el equipo, cómo trabaja, quiénes lo integran y cuál es el siguiente paso. La estructura busca que esa confianza previa encuentre un lugar claro en internet.\n\nEl trabajo incluyó el diseño y desarrollo del sitio, la configuración del email institucional, la instalación de Google Search Console y Jetpack Stats, y el mantenimiento continuo."
+      },
+      "en": {
+        "title": "An experience designed around a name search",
+        "body": "The website organizes the information a family needs after receiving a referral: what the team does, how it works, who is part of it and what to do next. The structure gives that existing trust a clear place online.\n\nThe work included website design and development, institutional email setup, Google Search Console and Jetpack Stats, and ongoing maintenance."
+      }
+    },
+    {
+      "type": "text",
+      "es": {
+        "title": "Cómo leer estos datos",
+        "body": "Los datos tienen fecha de corte al 8 de diciembre de 2026; diciembre estaba en curso. Los clics e impresiones provienen de Google Search Console. Las vistas de página y los clics en WhatsApp provienen de Jetpack Stats. El volumen de emails es un dato reportado por el equipo web, no una medición de esas plataformas. Las vistas son visitas a páginas, no personas únicas; los clics a WhatsApp no equivalen a mensajes enviados ni consultas confirmadas. No se atribuyen pacientes ni ingresos al sitio."
+      },
+      "en": {
+        "title": "How to read the data",
+        "body": "Data is current through 8 December 2026; December was still in progress. Clicks and impressions come from Google Search Console. Page views and WhatsApp button clicks come from Jetpack Stats. Email volume was reported by the web team and was not measured by those platforms. Page views are not unique people; WhatsApp clicks are not confirmed messages or inquiries. No patients or revenue are attributed to the website."
+      }
+    },
+    {
+      "type": "text",
+      "es": {
+        "title": "La siguiente etapa",
+        "body": "Las búsquedas genéricas ya muestran el sitio: «psicopedagogia» registró 159 impresiones y «psicopedagoga», 107, todavía sin clics al 8 de diciembre de 2026. La oportunidad es convertir esa visibilidad en visitas con contenido local más claro y una renovación visual."
+      },
+      "en": {
+        "title": "The next phase",
+        "body": "The website is already appearing for broader searches: “psychopedagogia” had 159 impressions and “psychopedagoga” had 107, with no clicks as of 8 December 2026. The opportunity is to turn that visibility into visits through clearer local content and a visual refresh."
+      }
+    },
+    {
+      "type": "text",
+      "es": {
+        "title": "En sus palabras",
+        "body": "«Gracias a su trabajo, logramos incrementar significativamente las visitas a nuestra página, generar nuevos contactos e ingresos de pacientes, y que muchas más familias pudieran conocernos.»\n\n— Equipo de E.P.P.I.N."
+      },
+      "en": {
+        "title": "In their words",
+        "body": "“Thanks to their work, we significantly increased visits to our website, generated new contacts and patient admissions, and helped many more families find us.”\n\n— E.P.P.I.N. team"
+      }
+    }
+  ],
+  "status": "live",
+  "cover": "/images/uploads/eppin-case-cover.png",
+  "coverSize": "full",
+  "external": "https://eppin.com.ar/",
+  "title": "E.P.P.I.N.",
+  "category": "web"
+}

@@ -2,7 +2,7 @@
   "demo": false,
   "en": {
     "summary": "An identity for an Argentine accessories brand built around change.",
-    "description": "Ryūkō takes a minimalist approach to handbags and backpacks. Its identity expresses transformation through a serif wordmark and a flowing symbol.\n\nThe visual system extends to packaging, shopping bags and signage, supported by art direction for product photography.",
+    "description": "Ryūkō is an Argentine handbag and backpack brand whose identity treats change as part of its essence. The project expresses that idea through a minimalist presence and a visual system designed to work across different touchpoints.\n\nThe serif wordmark provides a restrained foundation; the flowing symbol introduces movement and a distinctive gesture. Art direction carries the identity into product photography.\n\nThe system extends to packaging, shopping bags and signage. Each application offers a tangible way to present the brand while keeping its elements connected.",
     "scope": "Branding · Art direction · Social media",
     "role": "Visual identity design and art direction.",
     "alt": "Black Ryūkō sign with a white wordmark and flowing symbol mounted on a concrete wall.",
@@ -13,7 +13,7 @@
   "featured": true,
   "es": {
     "summary": "Una identidad para una marca argentina de accesorios que entiende el cambio como parte de su esencia.",
-    "description": "Ryūkō propone una mirada minimalista sobre bolsos y mochilas. Su identidad traduce la transformación en un logotipo serif y un símbolo ondulado.\n\nEl sistema visual se extiende a packaging, bolsas y señalética, con dirección de arte para fotografía de producto.",
+    "description": "Ryūkō es una marca argentina de bolsos y mochilas cuya identidad toma el cambio como parte de su esencia. El proyecto busca expresar esa idea con una presencia minimalista y un sistema visual capaz de acompañar distintos puntos de contacto.\n\nEl logotipo serif aporta una base sobria; el símbolo ondulado introduce movimiento y funciona como un gesto distintivo. La dirección de arte acompaña esa identidad en la fotografía de producto.\n\nEl sistema se extiende a packaging, bolsas y señalética. Cada aplicación suma una forma concreta de presentar la marca sin perder la relación entre sus elementos.",
     "scope": "Branding · Dirección de arte · Social media",
     "role": "Diseño de identidad visual y dirección de arte.",
     "alt": "Cartel negro de Ryūkō con logotipo blanco y símbolo ondulado sobre una pared de hormigón.",
@@ -71,5 +71,29 @@
   ],
   "cover": "/images/uploads/cartel.jpg",
   "title": "Ryuko",
-  "category": "branding"
+  "category": "branding",
+  "blocks": [
+    {
+      "type": "text",
+      "es": {
+        "title": "El cambio como idea de marca",
+        "body": "La identidad reúne un logotipo serif y un símbolo ondulado para representar una marca de accesorios desde una mirada minimalista. La combinación propone contraste entre una tipografía sobria y una forma que sugiere movimiento."
+      },
+      "en": {
+        "title": "Change as a brand idea",
+        "body": "The identity pairs a serif wordmark with a flowing symbol to express an accessories brand through a minimalist lens. The combination balances restrained typography with a shape that suggests movement."
+      }
+    },
+    {
+      "type": "text",
+      "es": {
+        "title": "Un sistema que acompaña al producto",
+        "body": "Packaging, bolsas y señalética trasladan la identidad a distintos soportes. La dirección de arte para fotografía de producto ayuda a presentar bolsos y mochilas dentro del mismo universo visual."
+      },
+      "en": {
+        "title": "A system that supports the product",
+        "body": "Packaging, shopping bags and signage bring the identity into different formats. Art direction for product photography presents the handbags and backpacks within the same visual world."
+      }
+    }
+  ]
 }

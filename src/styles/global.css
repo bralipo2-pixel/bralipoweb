@@ -29,6 +29,13 @@
 .effect-toggle>.icon{font-size:14px}
 .footer>div:not(.footer-bottom){flex-wrap:wrap}
 .footer>div:not(.footer-bottom)>a{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.footer-bottom button{padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;text-align:left}
+.footer-bottom button:hover{text-decoration:underline}
+.service-detail-copy{display:grid;gap:38px;margin:72px auto 50px;max-width:1120px}
+.service-detail-copy article{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:8vw;border-top:1px solid var(--line);padding-top:26px}
+.service-detail-copy h2{font-size:clamp(24px,3vw,38px);max-width:420px}
+.service-detail-copy p{max-width:700px;font-size:15px;line-height:1.8;color:var(--muted)}
+@media(max-width:640px){.service-detail-copy{gap:28px;margin:48px auto 36px}.service-detail-copy article{grid-template-columns:1fr;gap:14px}.service-detail-copy p{font-size:14px}}
 .labs-wordmark .icon{vertical-align:baseline}
 .process-grid>div{transition:border-color .25s}
 @media(hover:hover) and (pointer:fine){.process-grid>div:hover{border-top-color:var(--dark)}}
@@ -54,3 +61,26 @@ main{padding-top:104px}.is-home main{padding-top:0}.header .logo{width:166px}.mo
 .case-cover img,.gallery figure img{display:block;width:auto;height:auto;max-width:100%;max-height:min(75svh,800px);object-fit:contain;margin-inline:auto}
 .case-cover[data-size="compact"] img,.gallery figure[data-size="compact"] img{max-width:min(100%,720px);max-height:min(55svh,480px)}
 .case-cover[data-size="full"] img,.gallery figure[data-size="full"] img{width:100%;max-height:none}
+/* Case-study covers bleed to the viewport edges while keeping their natural ratio. */
+.is-case main{padding-top:0}
+.header{background:#1e1e1e9c;border:1px solid #ffffff24;backdrop-filter:blur(22px) saturate(130%);-webkit-backdrop-filter:blur(22px) saturate(130%);box-shadow:0 8px 40px #00000012}
+.case-hero{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:clamp(560px,68svh,780px);overflow:hidden;background:#171817}
+.case-cover{position:absolute;inset:0;width:100%;height:100%;margin:0;overflow:hidden;background:#252622}
+.case-cover img{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center;background:transparent}
+.case-hero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#111e 0%,#111b 38%,#1115 74%,#1112 100%),linear-gradient(0deg,#111e 0%,#1118 30%,transparent 76%),linear-gradient(180deg,#111b 0%,transparent 34%);pointer-events:none}
+.case-heading{position:relative;z-index:2;width:100%;padding:150px var(--gutter) 64px}
+.case-heading .back-link{color:#fff;margin-bottom:34px}
+.case-heading-copy{max-width:1120px}
+.case-heading .eyebrow{color:var(--lime);text-shadow:0 1px 18px #0008}
+.case-heading h1{max-width:1100px;color:#fff;font-size:clamp(56px,7.2vw,118px);line-height:.94;text-shadow:0 2px 30px #0008}
+.case-heading .intro-text{max-width:780px;color:#fff;margin:24px 0 0;font-size:clamp(17px,2vw,25px);line-height:1.5;text-shadow:0 1px 20px #000b}
+.case-heading .sample-notice{background:#111b;color:#fff}
+.case-overview{padding:clamp(70px,9vw,130px) var(--gutter)}
+.case-overview-content{max-width:1000px;margin:0 auto}
+.case-overview .eyebrow{color:var(--lime);margin-bottom:20px}
+.case-overview h2{max-width:850px;margin:0 0 34px}
+.case-overview .case-copy{max-width:850px}
+@media(max-width:640px){.case-hero{min-height:min(76svh,680px)}.case-heading{padding:132px var(--gutter) 48px}.case-heading .back-link{margin-bottom:30px}.case-heading h1{font-size:clamp(48px,13vw,82px)}.case-heading .intro-text{font-size:17px}.case-overview{padding-top:68px;padding-bottom:68px}}
+
+@media(max-width:640px){.case-page[data-case='aelia'] .case-heading h1{font-size:clamp(32px,9.6vw,60px);letter-spacing:-.065em;white-space:nowrap;max-width:100%}}
+@media(prefers-reduced-motion:no-preference){.eppin-bar-track i{transform:scaleX(0);transform-origin:left;transition:transform 900ms cubic-bezier(.2,.75,.25,1)}.eppin-growth.is-visible .eppin-bar-track i{transform:scaleX(1)}}

@@ -2,7 +2,7 @@
   "demo": false,
   "en": {
     "summary": "Brand identity and website design for a playful brand.",
-    "description": "The Crunchill project brings branding and web development into one experience. Its logo, colors and typography work together to express the brand’s personality.\n\nThe website carries that visual language into a responsive digital experience with clear navigation.",
+    "description": "Crunchill brings visual identity and web development together in one project. The design challenge was to carry the brand’s playful character into a coherent system, from its graphic elements to its digital experience.\n\nThe wordmark, violet symbol, colors and typography form the visual foundation. Their contrast against dark blue creates a recognizable signature and sets the tone for brand applications.\n\nThe website brings that language into the digital space through a responsive experience and clear navigation. The identity and website work as connected parts of the brand.",
     "scope": "Branding · Visual identity · Web design and development",
     "role": "Visual identity design and web development.",
     "alt": "White Crunchill wordmark with a purple symbol on a dark blue background.",
@@ -13,7 +13,7 @@
   "featured": true,
   "es": {
     "summary": "Identidad visual y diseño web para una marca con personalidad lúdica.",
-    "description": "El proyecto de Crunchill conecta branding y desarrollo web en una misma experiencia. La identidad reúne logotipo, colores y tipografías para expresar el carácter de la marca.\n\nEl sitio adapta ese lenguaje al entorno digital con un diseño responsive y una navegación clara.",
+    "description": "Crunchill reúne identidad visual y desarrollo web en un mismo proyecto. El desafío de diseño fue llevar el carácter lúdico de la marca a un sistema coherente, desde sus elementos gráficos hasta la experiencia digital.\n\nEl logotipo, el símbolo violeta, los colores y las tipografías forman la base visual. Su contraste sobre azul oscuro crea una firma reconocible y establece el tono para las aplicaciones.\n\nEl sitio web lleva ese lenguaje al entorno digital mediante una experiencia responsive y una navegación clara. Así, la identidad y la presencia web se presentan como partes conectadas de la marca.",
     "scope": "Branding · Identidad visual · Diseño y desarrollo web",
     "role": "Diseño de identidad visual y desarrollo web.",
     "alt": "Logotipo de Crunchill en blanco con símbolo violeta sobre fondo azul oscuro.",
@@ -82,5 +82,29 @@
   ],
   "cover": "/images/uploads/e0rsga0hiexlubl5i3ilvl6zg0.webp",
   "title": "Crunchill",
-  "category": "web"
+  "category": "web",
+  "blocks": [
+    {
+      "type": "text",
+      "es": {
+        "title": "Un lenguaje visual con personalidad",
+        "body": "El logotipo y el símbolo violeta se combinan con el color y la tipografía para expresar el tono lúdico de Crunchill. El contraste sobre fondos oscuros ayuda a que la identidad conserve una presencia marcada."
+      },
+      "en": {
+        "title": "A visual language with personality",
+        "body": "The wordmark and violet symbol work with color and typography to express Crunchill’s playful tone. Contrast against dark backgrounds gives the identity a distinctive presence."
+      }
+    },
+    {
+      "type": "text",
+      "es": {
+        "title": "La marca también vive en la web",
+        "body": "El sitio responsive traslada la identidad al entorno digital. La navegación clara organiza la experiencia en distintas pantallas y mantiene conectados el diseño web y el sistema visual."
+      },
+      "en": {
+        "title": "Bringing the brand into the web",
+        "body": "The responsive website carries the identity into the digital space. Clear navigation supports the experience across screen sizes and connects web design with the visual system."
+      }
+    }
+  ]
 }

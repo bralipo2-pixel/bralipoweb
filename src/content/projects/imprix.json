@@ -2,7 +2,7 @@
   "demo": false,
   "en": {
     "summary": "Visual identity and a website for a textile printing brand.",
-    "description": "Imprix combines an urban aesthetic with a versatile graphic system. The wordmark explores ink-inspired shapes, supported by a distinctive symbol and a green, black and white palette.\n\nThe project includes product applications presented through mockups and the creation of the brand’s website.",
+    "description": "Imprix is a textile printing brand, so its identity needed to work both as a visual signature and on products. The direction combines an urban aesthetic with a versatile system designed to adapt across formats.\n\nThe wordmark explores ink-inspired shapes and is supported by a custom symbol. Green, black and white create a high-contrast palette that stays clear across brand applications.\n\nThe project brings together visual identity, product mockups and web design. One direction connects Imprix’s textile products with its digital presence.",
     "scope": "Branding · Art direction · Product mockups · Web design",
     "role": "Visual identity, product applications and website design.",
     "alt": "Natural-colored tote bag displaying Imprix’s green and black branding, resting on grass.",
@@ -13,7 +13,7 @@
   "featured": true,
   "es": {
     "summary": "Identidad visual y sitio web para una marca de estampados textiles.",
-    "description": "Imprix combina una estética urbana con un sistema gráfico versátil. El logotipo explora formas inspiradas en la tinta, acompañado por un símbolo propio y una paleta de verde, negro y blanco.\n\nEl proyecto incluye aplicaciones en productos mediante mockups y la creación de su sitio web.",
+    "description": "Imprix es una marca de estampados textiles, así que su identidad debía funcionar tanto como firma visual como sobre los productos. La dirección combina una estética urbana con un sistema versátil, preparado para acompañar distintos formatos.\n\nEl logotipo explora formas inspiradas en la tinta y se apoya en un símbolo propio. El verde, el negro y el blanco construyen una paleta de alto contraste que mantiene una lectura clara en las aplicaciones de marca.\n\nEl proyecto reúne identidad visual, mockups de producto y diseño web. La misma dirección conecta las prendas y piezas textiles con la presencia digital de Imprix.",
     "scope": "Branding · Dirección de arte · Mockups · Diseño web",
     "role": "Diseño de identidad, aplicaciones de producto y sitio web.",
     "alt": "Bolsa de tela color natural con la identidad de Imprix en verde y negro, apoyada sobre césped.",
@@ -72,5 +72,29 @@
   "status": "experiment",
   "cover": "/images/uploads/dropped-tote-bag-on-grass-mockup.jpg",
   "title": "Imprix",
-  "category": "branding"
+  "category": "branding",
+  "blocks": [
+    {
+      "type": "text",
+      "es": {
+        "title": "Una identidad inspirada en el estampado",
+        "body": "Las formas del logotipo toman como punto de partida la tinta y el proceso de imprimir. El símbolo y la paleta verde, negra y blanca completan un lenguaje visual urbano y adaptable a diferentes aplicaciones."
+      },
+      "en": {
+        "title": "An identity inspired by print",
+        "body": "The wordmark takes inspiration from ink and the process of printing. A custom symbol and a green, black and white palette complete an urban visual language that can adapt to different applications."
+      }
+    },
+    {
+      "type": "text",
+      "es": {
+        "title": "De las aplicaciones al sitio web",
+        "body": "Los mockups muestran cómo la identidad puede trasladarse a productos y materiales de marca. El sitio web suma un espacio digital para presentar Imprix y mantener la misma dirección visual."
+      },
+      "en": {
+        "title": "From brand applications to the website",
+        "body": "Product and brand mockups show how the identity can extend across different materials. The website adds a digital space to present Imprix while keeping the same visual direction."
+      }
+    }
+  ]
 }

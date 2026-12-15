@@ -1,0 +1,89 @@
+---
+import Icon from './Icon.jsx';
+import {href} from '../data.js';
+const {lang='es'}=Astro.props;
+const es=lang==='es';
+---
+<section class="eppin-evidence section" aria-labelledby="eppin-results-title">
+  <p class="eyebrow">02 / {es?'RESULTADOS':'RESULTS'}</p>
+  <div class="eppin-evidence-heading">
+    <div><h2 id="eppin-results-title">{es?'Una presencia que se puede medir.':'A presence you can measure.'}</h2><p>{es?'Datos acumulados desde el lanzamiento; cada fuente conserva su propio período.':'Data collected since launch; each source keeps its own reporting period.'}</p></div>
+    <span class="eppin-cutoff">{es?'Corte: 8 dic. 2026':'As of: 8 Dec 2026'}</span>
+  </div>
+  <div class="eppin-metrics" aria-label={es?'Indicadores del caso E.P.P.I.N.':'E.P.P.I.N. case metrics'}>
+    <article><strong>333</strong><span>{es?'clics desde Google':'Google clicks'}</span><small>Google Search Console · 07/10/2025–08/12/2026</small></article>
+    <article><strong>{es?'5.684':'5,684'}</strong><span>{es?'impresiones en Google':'Google impressions'}</span><small>Google Search Console · {es?'7 oct 2025–8 dic 2026':'7 Oct 2025–8 Dec 2026'}</small></article>
+    <article><strong>{es?'5,86%':'5.86%'}</strong><span>CTR</span><small>{es?'Google Search Console · mismo período':'Google Search Console · same period'}</small></article>
+    <article><strong>77</strong><span>{es?'clics en WhatsApp':'WhatsApp button clicks'}</span><small>Jetpack Stats · 01/09/2025–08/12/2026</small></article>
+  </div>
+  <div class="eppin-growth">
+    <div><p class="eyebrow">{es?'VISIBILIDAD EN BÚSQUEDAS':'SEARCH VISIBILITY'}</p><h3>{es?'Más impresiones en Google':'More Google impressions'}</h3><p>{es?'Comparación de los primeros 90 días con datos y los últimos 90 días al corte.':'First 90 days with data compared with the last 90 days up to the cut-off.'}</p></div>
+    <div class="eppin-bars" role="img" aria-label={es?'Impresiones: 642 en los primeros 90 días y 1.663 en los últimos 90 días. 2,6 veces más.':'Impressions: 642 in the first 90 days and 1,663 in the last 90 days. 2.6 times higher.'}>
+      <div class="eppin-bar-row"><span>{es?'Primeros 90 días':'First 90 days'}</span><div class="eppin-bar-track"><i style="--bar:38.6%"></i></div><b>642</b></div>
+      <div class="eppin-bar-row"><span>{es?'Últimos 90 días':'Last 90 days'}</span><div class="eppin-bar-track"><i style="--bar:100%"></i></div><b>1.663</b></div>
+      <p class="eppin-multiplier">{es?'×2,6':'×2.6'}</p>
+      <small>Google Search Console · {es?'7 oct 2025–4 ene 2026 vs. 10 sep–8 dic 2026':'7 Oct 2025–4 Jan 2026 vs. 10 Sep–8 Dec 2026'}</small>
+    </div>
+  </div>
+  <div class="eppin-queries">
+    <div><p class="eyebrow">{es?'BÚSQUEDAS POR NOMBRE':'BRANDED SEARCHES'}</p><h3>{es?'Las familias encuentran el nombre':'Families find the name'}</h3></div>
+    <dl><div><dt>“eppin”</dt><dd>132 {es?'clics':'clicks'} · {es?'posición media':'avg. position'} {es?'2,7':'2.7'}</dd></div><div><dt>“eppin pilar”</dt><dd>23 {es?'clics':'clicks'} · {es?'posición media':'avg. position'} {es?'3,2':'3.2'}</dd></div></dl>
+    <small>Google Search Console · {es?'7 oct 2025–8 dic 2026':'7 Oct 2025–8 Dec 2026'}</small>
+  </div>
+  <div class="eppin-page-views"><h3>{es?'Páginas que acompañan la consulta':'Pages supporting the inquiry'}</h3><div><span>{es?'Contacto':'Contact'}</span><strong>232</strong><span>{es?'vistas de página':'page views'}</span></div><div><span>{es?'Equipo':'Team'}</span><strong>299</strong><span>{es?'vistas de página':'page views'}</span></div><small>Jetpack Stats · {es?'1 sep 2025–8 dic 2026':'1 Sep 2025–8 Dec 2026'} · {es?'vistas, no usuarios únicos':'page views, not unique users'}</small></div>
+  <div class="eppin-signals">
+    <article><strong>99%</strong><span>{es?'de los clics de Google desde Argentina':'of Google clicks from Argentina'}</span><small>330 de 333 · Search Console</small></article>
+    <article><strong>71%</strong><span>{es?'de los clics de Google desde celular':'of Google clicks from mobile'}</span><small>235 de 333 · Search Console</small></article>
+    <article><strong>1.793</strong><span>{es?'vistas de página desde Argentina':'page views from Argentina'}</span><small>Jetpack Stats · 01/09/2025–08/12/2026</small></article>
+    <article><strong>~17</strong><span>{es?'emails por mes, reportados por el equipo':'emails a month, reported by the team'}</span><small>{es?'Dato reportado; no medido por Analytics':'Reported; not measured by Analytics'}</small></article>
+  </div>
+  <div class="eppin-journey-wrap">
+    <div><p class="eyebrow">{es?'EL RECORRIDO':'THE JOURNEY'}</p><h3>{es?'De una recomendación a una consulta':'From a referral to an inquiry'}</h3></div>
+    <ol class="eppin-journey">
+      {[es?'Recomendación':'Referral',es?'Búsqueda':'Search',es?'Sitio web':'Website',es?'WhatsApp o email':'WhatsApp or email'].map((label,i)=><li><span>{String(i+1).padStart(2,'0')}</span><b>{label}</b>{i<3&&<svg viewBox="0 0 32 16" aria-hidden="true"><path d="M1 8h27m-6-6 6 6-6 6"/></svg>}</li>)}
+    </ol>
+  </div>
+  <div class="eppin-case-cta"><h3>{es?'¿Tu negocio también vive de recomendaciones?':'Does your business also run on referrals?'}</h3><a class="button" href={href(lang,'contact')}>{es?'Empezar un proyecto':'Start a project'}<span aria-hidden="true"><Icon name="arrow-up-right"/></span></a></div>
+</section>
+<style>
+  .eppin-evidence{background:#f3f4ef;color:#1e1e1e}
+  .eppin-evidence .eyebrow{color:#555b50}
+  .eppin-evidence-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px}
+  .eppin-evidence-heading h2{max-width:760px}
+  .eppin-evidence-heading p,.eppin-growth p{margin:16px 0 0;color:#555b50;line-height:1.65}
+  .eppin-cutoff{font-size:12px;white-space:nowrap;color:#555b50}
+  .eppin-metrics,.eppin-signals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #1e1e1e35;border-left:1px solid #1e1e1e35}
+  .eppin-metrics article,.eppin-signals article{min-width:0;padding:22px;border-right:1px solid #1e1e1e35;border-bottom:1px solid #1e1e1e35;display:flex;flex-direction:column;gap:9px}
+  .eppin-metrics strong,.eppin-signals strong{font-family:Hubot,Arial,sans-serif;font-size:clamp(32px,4vw,54px);letter-spacing:-.06em;line-height:1}
+  .eppin-metrics span,.eppin-signals span{font-size:14px;line-height:1.4}
+  .eppin-metrics small,.eppin-signals small,.eppin-bars small{font-size:10px;line-height:1.5;color:#666a61}
+  .eppin-growth{display:grid;grid-template-columns:.8fr 1.2fr;gap:8vw;align-items:start;padding:72px 0}
+  .eppin-growth h3,.eppin-journey-wrap h3{font-size:clamp(24px,3vw,38px)}
+  .eppin-bars{display:grid;gap:14px;padding-top:54px}
+  .eppin-bar-row{display:grid;grid-template-columns:minmax(100px,.6fr) minmax(100px,1.6fr) 58px;align-items:center;gap:14px;font-size:12px}
+  .eppin-bar-row b{text-align:right;font-size:14px}
+  .eppin-bar-track{height:20px;background:#d9ded4;overflow:hidden}
+  .eppin-bar-track i{display:block;width:var(--bar);height:100%;background:#70ef37}
+  .eppin-multiplier{font-family:Hubot,Arial,sans-serif;font-size:clamp(38px,5vw,64px);line-height:1;letter-spacing:-.06em;margin:6px 0 0;text-align:right}
+  .eppin-queries{display:grid;grid-template-columns:.8fr 1.2fr auto;gap:28px;align-items:center;border-top:1px solid #1e1e1e35;padding:36px 0}
+  .eppin-queries h3{font-size:clamp(22px,2.6vw,32px)}
+  .eppin-queries dl{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:0}
+  .eppin-queries dl>div{border-left:2px solid #70ef37;padding-left:14px}
+  .eppin-queries dt{font-family:Hubot,Arial,sans-serif;font-size:20px}
+  .eppin-queries dd{margin:6px 0 0;font-size:11px;color:#555b50}
+  .eppin-queries>small{font-size:10px;color:#666a61}
+  .eppin-page-views{display:grid;grid-template-columns:1fr auto auto;gap:10px 24px;align-items:baseline;border-top:1px solid #1e1e1e35;padding:28px 0}
+  .eppin-page-views h3{grid-column:1/-1;font-size:clamp(22px,2.6vw,32px);margin-bottom:8px}
+  .eppin-page-views>div{display:flex;align-items:baseline;gap:10px}
+  .eppin-page-views>div strong{font-family:Hubot,Arial,sans-serif;font-size:28px;letter-spacing:-.05em}
+  .eppin-page-views>div span:last-child,.eppin-page-views>small{font-size:10px;color:#666a61}
+  .eppin-journey-wrap{border-top:1px solid #1e1e1e35;padding-top:40px;margin-top:54px;display:grid;grid-template-columns:.7fr 1.3fr;gap:6vw;align-items:center}
+  .eppin-journey{list-style:none;padding:0;margin:0;display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .eppin-journey li{display:flex;align-items:center;gap:8px;font-size:12px}
+  .eppin-journey li>span{font-size:10px;color:#6d7468}
+  .eppin-journey svg{width:28px;flex:none;stroke:#31362f;stroke-width:1.5;fill:none}
+  .eppin-case-cta{display:flex;justify-content:space-between;align-items:center;gap:24px;border-top:1px solid #1e1e1e35;padding-top:36px;margin-top:42px}
+  .eppin-case-cta h3{max-width:600px;font-size:clamp(23px,3vw,36px)}
+  .eppin-case-cta .button{white-space:nowrap}
+  @media(max-width:760px){.eppin-metrics,.eppin-signals{grid-template-columns:repeat(2,minmax(0,1fr))}.eppin-growth,.eppin-journey-wrap{grid-template-columns:1fr;gap:28px}.eppin-evidence-heading{align-items:start;flex-direction:column}.eppin-journey{align-items:flex-start;flex-direction:column}.eppin-journey li{min-height:28px}.eppin-journey svg{transform:rotate(90deg);margin-left:8px}.eppin-growth{padding:48px 0}.eppin-bars{padding-top:0}.eppin-metrics article,.eppin-signals article{padding:16px}.eppin-queries{grid-template-columns:1fr;gap:18px}.eppin-queries dl{grid-template-columns:1fr 1fr}.eppin-page-views{grid-template-columns:1fr auto auto;gap:8px 12px}.eppin-case-cta{align-items:flex-start;flex-direction:column}}
+</style>

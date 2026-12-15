@@ -3,13 +3,14 @@ import Icon from '../components/Icon.jsx';
 import Analytics from '../components/Analytics.astro';
 import '../styles/global.css';
 import {href,t,indexable} from '../data.js';
-const {lang='es',title,description,otherPath,canonicalPath=Astro.url.pathname,image='/images/logowhite.png',demo=false}=Astro.props;
+const {lang='es',title,description,otherPath,canonicalPath=Astro.url.pathname,image='/images/logowhite.png',demo=false,casePage=false}=Astro.props;
 const origin=Astro.site?.origin||'http://localhost:4321';
 const live=indexable&&!demo&&!origin.includes('localhost');
 const canonical=new URL(canonicalPath,origin).href;
 const other=lang==='es'?'en':'es';
 const nav=[['projects',t(lang,'Proyectos','Projects')],['services',t(lang,'Servicios','Services')],['labs','Labs'],['studio',t(lang,'Estudio','Studio')]];
 const isHome=Astro.url.pathname===href(lang,'home')||Astro.url.pathname===href(lang,'labs');
+const analyticsConfigured=/^G-[A-Z0-9]+$/.test(import.meta.env.PUBLIC_GA_ID||'')&&import.meta.env.CONTEXT==='production';
 ---
 <!doctype html>
 <html lang={lang}>
@@ -23,7 +24,7 @@ const isHome=Astro.url.pathname===href(lang,'home')||Astro.url.pathname===href(l
  <link rel="preload" href="/fonts/HubotSans.ttf" as="font" type="font/ttf" crossorigin/>
  {live&&<script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@type':'Organization',name:'Bralipo',url:origin,logo:new URL('/images/logowhite.png',origin).href,email:'bralipo2@gmail.com',sameAs:['https://www.linkedin.com/company/bralipo/','https://www.instagram.com/bra.lipo/']})}/>}
 </head>
-<body id="top" class:list={{'is-home':isHome}}>
+<body id="top" class:list={{'is-home':isHome,'is-case':casePage}}>
  <Analytics lang={lang}/>
  <a class="skip-link" href="#main">{t(lang,'Saltar al contenido','Skip to content')}</a>
  <header class="header">
@@ -33,7 +34,7 @@ const isHome=Astro.url.pathname===href(lang,'home')||Astro.url.pathname===href(l
  </header>
  <nav id="mobile-menu" class="mobile-menu" aria-label={t(lang,'Menú móvil','Mobile menu')} hidden>{[...nav,['contact',t(lang,'Contacto','Contact')]].map(([key,label],i)=><a style={`--i:${i}`} href={href(lang,key)}>{label}<span><Icon name="arrow-up-right"/></span></a>)}</nav>
  <main id="main" tabindex="-1"><slot/></main>
- <footer class="footer"><a href={href(lang,'home')} class="logo"><img src="/images/logowhite.png" width="534" height="122" alt="BRALIPO" loading="lazy"/></a><p>{t(lang,'Diseño con intención. Tecnología con propósito.','Design with intent. Technology with purpose.')}</p><div><a href="mailto:bralipo2@gmail.com">Email <Icon name="arrow-up-right"/></a><a href="https://www.linkedin.com/company/bralipo/" target="_blank" rel="noopener noreferrer">LinkedIn <Icon name="arrow-up-right"/></a><a href="https://www.instagram.com/bra.lipo/" target="_blank" rel="noopener noreferrer">Instagram <Icon name="arrow-up-right"/></a></div><div class="footer-bottom"><span>© {new Date().getFullYear()} BRALIPO</span><span>{t(lang,'Desde Argentina, para cualquier lugar.','From Argentina, to everywhere.')}</span><a href="#top" data-top>{t(lang,'Volver arriba','Back to top')} <Icon name="arrow-up"/></a></div></footer>
+ <footer class="footer"><a href={href(lang,'home')} class="logo"><img src="/images/logowhite.png" width="534" height="122" alt="BRALIPO" loading="lazy"/></a><p>{t(lang,'Diseño con intención. Tecnología con propósito.','Design with intent. Technology with purpose.')}</p><div><a href="mailto:bralipo2@gmail.com">Email <Icon name="arrow-up-right"/></a><a href="https://www.linkedin.com/company/bralipo/" target="_blank" rel="noopener noreferrer">LinkedIn <Icon name="arrow-up-right"/></a><a href="https://www.instagram.com/bra.lipo/" target="_blank" rel="noopener noreferrer">Instagram <Icon name="arrow-up-right"/></a></div><div class="footer-bottom"><span>© {new Date().getFullYear()} BRALIPO</span><span>{t(lang,'Desde Argentina, para cualquier lugar.','From Argentina, to everywhere.')}</span>{analyticsConfigured&&<button type="button" data-consent-settings aria-expanded="false">{t(lang,'Preferencias de estadísticas','Analytics preferences')}</button>}<a href="#top" data-top>{t(lang,'Volver arriba','Back to top')} <Icon name="arrow-up"/></a></div></footer>
  <script>
  document.querySelector<HTMLAnchorElement>('.language')?.addEventListener('click',event=>{
   const language=(event.currentTarget as HTMLAnchorElement).getAttribute('lang');
@@ -55,16 +56,17 @@ const isHome=Astro.url.pathname===href(lang,'home')||Astro.url.pathname===href(l
   for(const entry of entries){
    if(!entry.isIntersecting)continue;
    revealObserver.unobserve(entry.target);
+   entry.target.classList.add('is-visible');
    if(reducedMotion.matches)continue;
    const animation=entry.target.animate(
-    [{opacity:.12,transform:'translateY(28px)'},{opacity:1,transform:'translateY(0)'}],
-    {duration:850,delay:Math.min(sequence++*85,255),easing:'cubic-bezier(.2,.75,.25,1)',fill:'backwards'}
+    [{opacity:.3,transform:'translateY(18px) scale(.99)'},{opacity:1,transform:'translateY(0) scale(1)'}],
+    {duration:780,delay:Math.min(sequence++*80,240),easing:'cubic-bezier(.2,.75,.25,1)',fill:'backwards'}
    );
    entranceAnimations.add(animation);
    animation.onfinish=animation.oncancel=()=>entranceAnimations.delete(animation);
   }
  },{threshold:.12,rootMargin:'0px 0px -24px 0px'});
- document.querySelectorAll('.section-heading,.work-card,.service-row,.process-grid>div,.service-intro>h2,.service-intro>p,.studio-section>.eyebrow,.studio-section>h1,.studio-section .detail-grid>div>h2,.studio-section .detail-grid>div>p,.studio-section .detail-grid>div>.text-link,.studio-pass,.listing-section>h1,.listing-section>.intro-text,.contact-band>div').forEach(el=>revealObserver.observe(el));
+ document.querySelectorAll('.section-heading,.work-card,.project-stack-cover,.service-row,.process-grid>div,.service-intro>h2,.service-intro>p,.services-art,.studio-background,.studio-section>.eyebrow,.studio-section>h1,.studio-section .detail-grid>div>h2,.studio-section .detail-grid>div>p,.studio-section .detail-grid>div>.text-link,.studio-pass,.listing-section>h1,.listing-section>.intro-text,.case-cover,.gallery figure,.eppin-metrics article,.eppin-growth,.eppin-queries,.eppin-page-views,.eppin-signals article,.eppin-journey-wrap,.quecomo-story .flow-card,.contact-band>div').forEach(el=>revealObserver.observe(el));
  reducedMotion.addEventListener('change',()=>{if(reducedMotion.matches)entranceAnimations.forEach(animation=>animation.cancel());});
  function closeMenu(){toggle?.setAttribute('aria-expanded','false');if(menu)menu.hidden=true;}
  toggle?.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));if(menu)menu.hidden=!open;});

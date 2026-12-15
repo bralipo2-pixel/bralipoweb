@@ -2,7 +2,7 @@
   "demo": false,
   "en": {
     "summary": "A bold, high-contrast identity for a creative agency.",
-    "description": "Rojo Agencia’s identity centers on communicating energy with clarity. A geometric wordmark, a distinctive symbol and a prominent red palette create a recognizable visual language.\n\nThe system includes layouts for social media and presentations, alongside applications across physical formats.",
+    "description": "Rojo Agencia needed an identity that could express energy while staying clear across every piece. The project was shaped around that balance: a direct, recognizable presence that is easy to apply.\n\nThe geometric wordmark and custom symbol form the core of the system. Red leads the palette, while black-and-white photography and green accents create high-contrast compositions.\n\nThe identity extends to social media assets, presentations and posters. Its visual language keeps its character as it moves from screen to physical formats.",
     "scope": "Branding · Visual identity · Art direction",
     "role": "Visual identity design and brand applications.",
     "alt": "Rojo Agencia posters featuring monochrome photographs, red lettering and green details on a wall.",
@@ -14,7 +14,7 @@
   "featured": true,
   "es": {
     "summary": "Una identidad de alto contraste para una agencia creativa con carácter.",
-    "description": "La identidad de Rojo Agencia parte de una idea: comunicar energía con claridad. El logotipo geométrico, el símbolo propio y el protagonismo del rojo construyen un lenguaje reconocible.\n\nEl sistema contempla composiciones para redes y presentaciones, además de aplicaciones en soportes físicos.",
+    "description": "Rojo Agencia necesitaba una identidad capaz de expresar energía y, al mismo tiempo, mantener claridad en cada pieza. El proyecto se trabajó desde esa tensión: una presencia directa, reconocible y fácil de aplicar.\n\nEl logotipo geométrico y el símbolo propio forman el núcleo del sistema. El rojo ocupa un lugar central en la paleta, mientras que el contraste con fotografías en blanco y negro y los acentos verdes construye composiciones de fuerte impacto visual.\n\nLa identidad se lleva a piezas para redes sociales, presentaciones y afiches. Así, el lenguaje visual conserva su carácter al pasar de una pantalla a un soporte físico.",
     "scope": "Branding · Identidad visual · Dirección de arte",
     "role": "Diseño de identidad visual y aplicaciones de marca.",
     "alt": "Afiches de Rojo Agencia con fotografías en blanco y negro, letras rojas y detalles verdes sobre una pared.",
@@ -106,5 +106,29 @@
   "status": null,
   "cover": "/images/uploads/presenting1.png",
   "title": "Rojo Agencia",
-  "category": "branding"
+  "category": "branding",
+  "blocks": [
+    {
+      "type": "text",
+      "es": {
+        "title": "Energía con una dirección clara",
+        "body": "La identidad combina un logotipo geométrico, un símbolo propio y una paleta donde el rojo tiene protagonismo. Las fotografías en blanco y negro y los detalles verdes suman contraste y ayudan a construir una presencia visual reconocible."
+      },
+      "en": {
+        "title": "Energy with a clear direction",
+        "body": "The identity combines a geometric wordmark, a custom symbol and a palette led by red. Black-and-white photography and green details add contrast and help create a recognizable visual presence."
+      }
+    },
+    {
+      "type": "text",
+      "es": {
+        "title": "Una identidad en distintos soportes",
+        "body": "El sistema se aplica en composiciones para redes sociales, presentaciones y afiches. Cada formato adapta la jerarquía y la escala de los elementos sin perder la personalidad visual de Rojo Agencia."
+      },
+      "en": {
+        "title": "An identity across formats",
+        "body": "The system appears in social media layouts, presentations and posters. Each format adapts the hierarchy and scale of the elements while keeping Rojo Agencia’s visual character."
+      }
+    }
+  ]
 }

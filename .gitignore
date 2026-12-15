@@ -10,3 +10,4 @@ release/
 *.log
 tmp/
 public/admin/decap-cms.js
+src/generated-image-map.json

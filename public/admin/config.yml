@@ -30,7 +30,7 @@ collections:
       - {label: Publicado, name: published, widget: boolean, default: false}
       - {label: Fecha de publicación, name: date, widget: datetime, default: '{{now}}', hint: 'El inicio muestra los cuatro proyectos publicados con fecha más reciente.'}
       - {label: Contenido de prueba, name: demo, widget: boolean, default: false, hint: 'Los ejemplos se excluyen de la versión indexable.'}
-      - {label: Destacado, name: featured, widget: boolean, default: true}
+      - {label: Mostrar en el inicio, name: featured, widget: boolean, default: true, hint: 'Si lo desactivás, el proyecto sigue publicado en Proyectos, pero no aparece entre los cuatro destacados del inicio.'}
       - {label: Orden, name: order, widget: number, default: 10, value_type: int, min: 0}
       - {label: Estado, name: status, widget: select, options: [experiment, prototype, live], default: experiment, required: false}
       - {label: Portada, name: cover, widget: image}
